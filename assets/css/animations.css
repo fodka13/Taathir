@@ -1,0 +1,199 @@
+/* Ta'thir Agency - Animations CSS */
+
+/* ===================================
+   ENTRANCE ANIMATIONS
+   =================================== */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInLeft {
+  from { opacity: 0; transform: translateX(30px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes fadeInRight {
+  from { opacity: 0; transform: translateX(-30px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.85); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes slideInFromBottom {
+  from { opacity: 0; transform: translateY(60px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===================================
+   FLOATING SHAPES (HERO)
+   =================================== */
+@keyframes float1 {
+  0%, 100% { transform: translate(0, 0) rotate(0deg); }
+  33% { transform: translate(20px, -15px) rotate(120deg); }
+  66% { transform: translate(-15px, 10px) rotate(240deg); }
+}
+
+@keyframes float2 {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(-25px, 20px) scale(1.05); }
+}
+
+@keyframes float3 {
+  0%, 100% { transform: translate(0, 0) rotate(0deg); }
+  50% { transform: translate(15px, -25px) rotate(180deg); }
+}
+
+@keyframes float4 {
+  0%, 100% { transform: translate(0, 0) scale(1) rotate(0deg); }
+  25% { transform: translate(-10px, 15px) scale(0.95) rotate(90deg); }
+  75% { transform: translate(10px, -15px) scale(1.05) rotate(270deg); }
+}
+
+@keyframes float5 {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(30px, -20px); }
+}
+
+@keyframes float6 {
+  0%, 100% { transform: translate(0, 0) rotate(0deg); }
+  33% { transform: translate(-20px, 10px) rotate(-120deg); }
+  66% { transform: translate(15px, -10px) rotate(-240deg); }
+}
+
+/* Apply floating animations to hero shapes */
+.hero-shapes .shape-1 { animation: float1 8s ease-in-out infinite; }
+.hero-shapes .shape-2 { animation: float2 10s ease-in-out infinite; }
+.hero-shapes .shape-3 { animation: float3 7s ease-in-out infinite; }
+.hero-shapes .shape-4 { animation: float4 12s ease-in-out infinite; }
+.hero-shapes .shape-5 { animation: float5 9s ease-in-out infinite; }
+.hero-shapes .shape-6 { animation: float6 11s ease-in-out infinite; }
+
+/* ===================================
+   PARTICLES
+   =================================== */
+@keyframes particleDrift {
+  0% { transform: translate(0, 0); opacity: 0.6; }
+  50% { opacity: 1; }
+  100% { transform: translate(var(--drift-x, 20px), var(--drift-y, -40px)); opacity: 0; }
+}
+
+.hero-particles .particle:nth-child(1) { animation: particleDrift 5s ease-in-out infinite; --drift-x: 15px; --drift-y: -35px; }
+.hero-particles .particle:nth-child(2) { animation: particleDrift 7s ease-in-out 1s infinite; --drift-x: -20px; --drift-y: -50px; }
+.hero-particles .particle:nth-child(3) { animation: particleDrift 6s ease-in-out 2s infinite; --drift-x: 25px; --drift-y: -45px; }
+.hero-particles .particle:nth-child(4) { animation: particleDrift 8s ease-in-out 0.5s infinite; --drift-x: -10px; --drift-y: -60px; }
+.hero-particles .particle:nth-child(5) { animation: particleDrift 5.5s ease-in-out 1.5s infinite; --drift-x: 30px; --drift-y: -30px; }
+
+/* ===================================
+   GLOWING PULSE (ACCENT ELEMENTS)
+   =================================== */
+@keyframes glowPulse {
+  0%, 100% { box-shadow: 0 0 15px rgba(228, 184, 36, 0.3); }
+  50% { box-shadow: 0 0 30px rgba(228, 184, 36, 0.6), 0 0 60px rgba(228, 184, 36, 0.2); }
+}
+
+@keyframes glowPulseBlue {
+  0%, 100% { box-shadow: 0 0 15px rgba(21, 84, 133, 0.4); }
+  50% { box-shadow: 0 0 30px rgba(21, 84, 133, 0.7), 0 0 60px rgba(21, 84, 133, 0.3); }
+}
+
+/* ===================================
+   TYPING CURSOR
+   =================================== */
+@keyframes blink {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0; }
+}
+
+/* ===================================
+   SCROLL INDICATOR
+   =================================== */
+@keyframes scrollBounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(8px); }
+}
+
+.cs-down_btn {
+  animation: scrollBounce 2s ease-in-out infinite;
+}
+
+/* ===================================
+   COUNTER ANIMATION ENHANCEMENT
+   =================================== */
+@keyframes countUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.cs-funfact_number {
+  animation: countUp 0.8s ease both;
+}
+
+/* ===================================
+   HOVER RIPPLE EFFECT
+   =================================== */
+@keyframes rippleEffect {
+  0% { transform: scale(0); opacity: 0.6; }
+  100% { transform: scale(3); opacity: 0; }
+}
+
+/* ===================================
+   SIDE HEADER SLIDE
+   =================================== */
+@keyframes sideSlideIn {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+
+/* ===================================
+   BRAND REVEAL
+   =================================== */
+@keyframes brandReveal {
+  from { clip-path: inset(0 100% 0 0); opacity: 0; }
+  to { clip-path: inset(0 0% 0 0); opacity: 1; }
+}
+
+/* ===================================
+   IMAGE PARALLAX TILT EFFECT
+   =================================== */
+@keyframes tiltFloat {
+  0%, 100% { transform: perspective(1000px) rotateX(0deg) rotateY(0deg); }
+  25% { transform: perspective(1000px) rotateX(1deg) rotateY(-1deg); }
+  75% { transform: perspective(1000px) rotateX(-1deg) rotateY(1deg); }
+}
+
+/* ===================================
+   STAGGER HELPER CLASSES
+   =================================== */
+.anim-delay-100 { animation-delay: 0.1s; }
+.anim-delay-200 { animation-delay: 0.2s; }
+.anim-delay-300 { animation-delay: 0.3s; }
+.anim-delay-400 { animation-delay: 0.4s; }
+.anim-delay-500 { animation-delay: 0.5s; }
+.anim-delay-600 { animation-delay: 0.6s; }
+.anim-delay-700 { animation-delay: 0.7s; }
+.anim-delay-800 { animation-delay: 0.8s; }
+
+/* ===================================
+   WOW ANIMATION OVERRIDE
+   =================================== */
+.wow {
+  visibility: hidden;
+}
+
+.animated {
+  visibility: visible !important;
+}
